@@ -5,6 +5,7 @@ import { motion } from 'framer-motion'
 import AnimatedSection from '@/components/AnimatedSection'
 import GradientButton from '@/components/GradientButton'
 import Navigation from '@/components/Navigation'
+import WebsiteFooter from '@/components/WebsiteFooter'
 import IcebergVisualization from '@/components/IcebergVisualization'
 import TestimonialCarousel from '@/components/TestimonialCarousel'
 import StatisticCard from '@/components/StatisticCard'
@@ -708,6 +709,7 @@ export default function Home() {
           </AnimatedSection>
         </section>
       </main>
+      <WebsiteFooter siteKey={recaptchaSiteKey} />
     </>
   )
 }
